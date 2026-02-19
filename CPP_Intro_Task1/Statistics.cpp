@@ -17,10 +17,10 @@ int main()
 {
 	cout << "=--------- Statistics ---------=" << "\n\n";
 
-	assert(HitAccuracy(4, 3) == 45);
+	assert(HitAccuracy(4, 3) == 75);
 	assert(HitAccuracy(2, 1) == 50);
 	assert(HitAccuracy(13, 13) == 100);
-	assert(HitAccuracy(173, 21) == 10);
+	assert(HitAccuracy(173, 21) == 12);
 	assert(HitAccuracy(0, 0) == 0);
 	for (const auto p : statsTable)
 	{
@@ -32,7 +32,16 @@ int main()
 
 int HitAccuracy(int fired, int hits)
 {
-	double percentage = 100 * hits / fired;
-	assert(hits <= fired && hits > 0 && fired > 0, "numbers need to be above 0");
+	double percentage;
+
+	assert(hits < fired && hits >= 0 || fired >= 0);
+	if (fired == 0 || hits == 0)
+	{
+		return  percentage = 0;
+	}
+	else
+	{
+		percentage = 100 * hits / fired;
+	}
 	return percentage;
 }

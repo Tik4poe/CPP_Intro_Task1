@@ -1,0 +1,4 @@
+﻿  Statistics.cpp
+B:\OneDrive\Documents\Git\CPP_Intro_Task1\CPP_Intro_Task1\Statistics.cpp(40,22): warning C4244: 'return': conversion from 'double' to 'int', possible loss of data
+B:\OneDrive\Documents\Git\CPP_Intro_Task1\CPP_Intro_Task1\Statistics.cpp(46,9): warning C4244: 'return': conversion from 'double' to 'int', possible loss of data
+  Statistics.vcxproj -> B:\OneDrive\Documents\Git\CPP_Intro_Task1\CPP_Intro_Task1\x64\Debug\Statistics.exe
