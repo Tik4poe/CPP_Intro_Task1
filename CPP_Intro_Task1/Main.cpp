@@ -12,12 +12,13 @@ int array01[20] = { 67,13,3,89,43,2,19,71,5,61,97,7,37,31,17,11,83,53,23,29 };
 void PrintArray(int array[], int size);
 string FizzBuzz(int n);
 int SmallestInt(int array[], int size);
+int HitAccuracy(int fired, int hits);
 
 int main()
 {
 	/*cout << "=--------- Print Array ---------=" << "\n\n";
 	PrintArray(array00, 10); cout << endl;
-	cout << "=================================" << endl;
+	cout << "\n=================================" << endl;
 
 	cout << "=--------- FIZZBUZZ ---------=" << "\n\n";
 
@@ -31,13 +32,17 @@ int main()
 		cout << "the output is: " << FizzBuzz(i) << endl;
 	}
 
-	cout << "=================================" << endl;*/
+	cout << "\n=================================" << endl;
 
 	cout << "=--------- Minimum Element ---------=" << "\n\n";
 	
 	assert(SmallestInt(array01, 20) == 2);
 	cout << "\nthe smallest value is: " << SmallestInt(array01, 20) << "|" << endl;
 	
+	cout << "\n=================================" << endl;*/
+
+	cout << "=--------- Statistics ---------=" << "\n\n";
+	cout << "your hit Accuracy is: " << HitAccuracy(10,5) << "%" << endl;
 	cout << "\n=================================" << endl;
 
 	cout << "\n\n=============== END ===============" << endl;
@@ -96,4 +101,12 @@ int SmallestInt(int array[], int size)
 		}
 	}
 	return minValue;
+}
+
+// 4) Statistics
+int HitAccuracy(int fired, int hits)
+{
+	double percentage = 100 * hits / fired;
+	assert(hits < fired && hits > 0 && fired > 0, "numbers need to be above 0");
+	return percentage;
 }
