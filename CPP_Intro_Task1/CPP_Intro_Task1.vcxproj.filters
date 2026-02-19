@@ -18,14 +18,5 @@
     <ClCompile Include="PrintArray.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="FIZZBUZZ.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="MinimumElement.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Statistics.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
   </ItemGroup>
 </Project>

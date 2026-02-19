@@ -24,6 +24,7 @@
     <ProjectGuid>{8dc68ad3-90df-409e-95a9-41e58cbbe0d2}</ProjectGuid>
     <RootNamespace>CPPIntroTask1</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>PrintArray</ProjectName>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
@@ -123,10 +124,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="FIZZBUZZ.cpp" />
-    <ClCompile Include="MinimumElement.cpp" />
     <ClCompile Include="PrintArray.cpp" />
-    <ClCompile Include="Statistics.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
