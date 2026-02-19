@@ -1,13 +1,16 @@
 #include <iostream>
+#include <string>
+#include <cassert>
 
 using namespace std;
 
 //Globals
 int array00[10] = { 3, 1, 4, 1, 5, 9, 2, 6, 5, 3 };
+int userInt = 0;
 
 //Declarations
 void PrintArray(int array[], int size);
-void FizzBuzz(int n);
+string FizzBuzz(int n);
 
 int main()
 {
@@ -17,10 +20,22 @@ int main()
 
 	cout << "=--------- FIZZBUZZ ---------=" << "\n\n";
 
+	int fbCtr = 0;
 
+	while (fbCtr <= 4)
+	{
+		cout << "please enter a whole number: ";
+		cin >> userInt;
+		assert(FizzBuzz(7) == "7");
+		assert(FizzBuzz(3) == "FIZZ");
+		assert(FizzBuzz(5) == "BUZZ");
+		assert(FizzBuzz(15) == "FIZZBUZZ");
+		cout << "the output is: " << FizzBuzz(userInt) << endl;
+		fbCtr++;
+	}
 
 	cout << "=================================" << endl;
-
+	
 	cout << "\n\n=============== END ===============" << endl;
 }
 
@@ -43,23 +58,23 @@ void PrintArray(int array[], int size)
 }
 
 // 2) FIZZBUZZ
-void FizzBuzz(int input)
+string FizzBuzz(int input)
 {
-
+	
 	if (input % 3 == 0 && input % 5 == 0)
 	{
-		cout << "FIZZBUZZ" << endl;
+		return "FIZZBUZZ";
 	}
 	else if (input % 3 == 0)
 	{
-		cout << "FIZZ" << endl;
+		return "FIZZ";
 	}
 	else if (input % 5 == 0)
 	{
-		cout << "BUZZ" << endl;
+		return "BUZZ";
 	}
 	else
 	{
-		cout << "your input was: " << input << endl;
+		return to_string(input);
 	}
 }
