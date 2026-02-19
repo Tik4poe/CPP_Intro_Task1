@@ -3,6 +3,9 @@
   "WorkspaceRootPath": "B:\\OneDrive\\Documents\\Git\\CPP_Intro_Task1\\CPP_Intro_Task1\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{2BEEF2EF-03D2-435D-A5DE-BC3C1062141B}|..\\Switch\\Switch.vcxproj|B:\\OneDrive\\Documents\\Git\\CPP_Intro_Task1\\Switch\\Switch.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{1DC0DE82-E6F7-4447-8C2C-921268B48CF2}|..\\Statistics\\Statistics.vcxproj|B:\\OneDrive\\Documents\\Git\\CPP_Intro_Task1\\CPP_Intro_Task1\\Statistics.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{1DC0DE82-E6F7-4447-8C2C-921268B48CF2}|..\\Statistics\\Statistics.vcxproj|solutionrelative:Statistics.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
@@ -23,12 +26,25 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Switch.cpp",
+              "DocumentMoniker": "B:\\OneDrive\\Documents\\Git\\CPP_Intro_Task1\\Switch\\Switch.cpp",
+              "RelativeDocumentMoniker": "..\\Switch\\Switch.cpp",
+              "ToolTip": "B:\\OneDrive\\Documents\\Git\\CPP_Intro_Task1\\Switch\\Switch.cpp",
+              "RelativeToolTip": "..\\Switch\\Switch.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-19T22:21:07.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "Statistics.cpp",
               "DocumentMoniker": "B:\\OneDrive\\Documents\\Git\\CPP_Intro_Task1\\CPP_Intro_Task1\\Statistics.cpp",
               "RelativeDocumentMoniker": "Statistics.cpp",
               "ToolTip": "B:\\OneDrive\\Documents\\Git\\CPP_Intro_Task1\\CPP_Intro_Task1\\Statistics.cpp",
               "RelativeToolTip": "Statistics.cpp",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAAgAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-02-19T06:58:11.898Z",
               "EditorCaption": ""
