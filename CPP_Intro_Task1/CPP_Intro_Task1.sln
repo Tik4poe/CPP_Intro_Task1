@@ -11,6 +11,8 @@ Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Minimum_Element", "..\Minim
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Statistics", "..\Statistics\Statistics.vcxproj", "{1DC0DE82-E6F7-4447-8C2C-921268B48CF2}"
 EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Switch", "..\Switch\Switch.vcxproj", "{2BEEF2EF-03D2-435D-A5DE-BC3C1062141B}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|x64 = Debug|x64
@@ -51,6 +53,14 @@ Global
 		{1DC0DE82-E6F7-4447-8C2C-921268B48CF2}.Release|x64.Build.0 = Release|x64
 		{1DC0DE82-E6F7-4447-8C2C-921268B48CF2}.Release|x86.ActiveCfg = Release|Win32
 		{1DC0DE82-E6F7-4447-8C2C-921268B48CF2}.Release|x86.Build.0 = Release|Win32
+		{2BEEF2EF-03D2-435D-A5DE-BC3C1062141B}.Debug|x64.ActiveCfg = Debug|x64
+		{2BEEF2EF-03D2-435D-A5DE-BC3C1062141B}.Debug|x64.Build.0 = Debug|x64
+		{2BEEF2EF-03D2-435D-A5DE-BC3C1062141B}.Debug|x86.ActiveCfg = Debug|Win32
+		{2BEEF2EF-03D2-435D-A5DE-BC3C1062141B}.Debug|x86.Build.0 = Debug|Win32
+		{2BEEF2EF-03D2-435D-A5DE-BC3C1062141B}.Release|x64.ActiveCfg = Release|x64
+		{2BEEF2EF-03D2-435D-A5DE-BC3C1062141B}.Release|x64.Build.0 = Release|x64
+		{2BEEF2EF-03D2-435D-A5DE-BC3C1062141B}.Release|x86.ActiveCfg = Release|Win32
+		{2BEEF2EF-03D2-435D-A5DE-BC3C1062141B}.Release|x86.Build.0 = Release|Win32
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
