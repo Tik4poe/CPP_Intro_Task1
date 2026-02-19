@@ -6,7 +6,6 @@ using namespace std;
 
 //Globals
 int array00[10] = { 3, 1, 4, 1, 5, 9, 2, 6, 5, 3 };
-int userInt = 0;
 
 //Declarations
 void PrintArray(int array[], int size);
@@ -20,18 +19,14 @@ int main()
 
 	cout << "=--------- FIZZBUZZ ---------=" << "\n\n";
 
-	int fbCtr = 0;
-
-	while (fbCtr <= 4)
-	{
-		cout << "please enter a whole number: ";
-		cin >> userInt;
 		assert(FizzBuzz(7) == "7");
 		assert(FizzBuzz(3) == "FIZZ");
 		assert(FizzBuzz(5) == "BUZZ");
 		assert(FizzBuzz(15) == "FIZZBUZZ");
-		cout << "the output is: " << FizzBuzz(userInt) << endl;
-		fbCtr++;
+
+	for (int i = 0; i <= 20; i++)
+	{
+		cout << "the output is: " << FizzBuzz(i) << endl;
 	}
 
 	cout << "=================================" << endl;
