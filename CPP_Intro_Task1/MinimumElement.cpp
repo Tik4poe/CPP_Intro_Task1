@@ -20,14 +20,14 @@ int main()
 // 3) Minimum Element
 int SmallestInt(int array[], int size)
 {
-	int minValue = array[0];
+	int minValue = array[0];// spot for the smallest value to live
 
-	for (int i = 1; i < size; i++)
+	for (int i = 1; i < size; i++)// look through array
 	{
-		if (array[i] < minValue)
+		if (array[i] < minValue)// if current value is smaller than current min value
 		{
-			minValue = array[i];
+			minValue = array[i];// it now lives in minValue
 		}
 	}
-	return minValue;
+	return minValue;// once loop is done smallest value now lives in minValue and gets returned
 }
