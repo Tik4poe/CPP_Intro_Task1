@@ -24,6 +24,7 @@
     <ProjectGuid>{f66ef897-7467-49f4-9fa7-9a65e6c41a3a}</ProjectGuid>
     <RootNamespace>MinimumElement</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>03_Minimum_Element</ProjectName>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">

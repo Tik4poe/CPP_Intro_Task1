@@ -27,6 +27,7 @@
     <ProjectGuid>{197cdc9f-604b-42fb-b47a-48c7764438c4}</ProjectGuid>
     <RootNamespace>FIZZBUZZ</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>02_FIZZBUZZ</ProjectName>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
