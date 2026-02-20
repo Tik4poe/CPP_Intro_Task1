@@ -3,11 +3,23 @@
   "WorkspaceRootPath": "B:\\OneDrive\\Documents\\Git\\CPP_Intro_Task1\\CPP_Intro_Task1\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{2BEEF2EF-03D2-435D-A5DE-BC3C1062141B}|..\\Switch\\Switch.vcxproj|B:\\OneDrive\\Documents\\Git\\CPP_Intro_Task1\\Switch\\Switch.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{1DC0DE82-E6F7-4447-8C2C-921268B48CF2}|..\\Statistics\\Statistics.vcxproj|B:\\OneDrive\\Documents\\Git\\CPP_Intro_Task1\\CPP_Intro_Task1\\Statistics.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{1DC0DE82-E6F7-4447-8C2C-921268B48CF2}|..\\Statistics\\Statistics.vcxproj|solutionrelative:Statistics.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DC68AD3-90DF-409E-95A9-41E58CBBE0D2}|CPP_Intro_Task1.vcxproj|B:\\OneDrive\\Documents\\Git\\CPP_Intro_Task1\\CPP_Intro_Task1\\PrintArray.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8DC68AD3-90DF-409E-95A9-41E58CBBE0D2}|CPP_Intro_Task1.vcxproj|solutionrelative:PrintArray.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F66EF897-7467-49F4-9FA7-9A65E6C41A3A}|..\\Minimum_Element\\Minimum_Element.vcxproj|B:\\OneDrive\\Documents\\Git\\CPP_Intro_Task1\\CPP_Intro_Task1\\MinimumElement.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F66EF897-7467-49F4-9FA7-9A65E6C41A3A}|..\\Minimum_Element\\Minimum_Element.vcxproj|solutionrelative:MinimumElement.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{197CDC9F-604B-42FB-B47A-48C7764438C4}|..\\FIZZBUZZ\\FIZZBUZZ.vcxproj|B:\\OneDrive\\Documents\\Git\\CPP_Intro_Task1\\CPP_Intro_Task1\\FIZZBUZZ.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{197CDC9F-604B-42FB-B47A-48C7764438C4}|..\\FIZZBUZZ\\FIZZBUZZ.vcxproj|solutionrelative:FIZZBUZZ.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BEEF2EF-03D2-435D-A5DE-BC3C1062141B}|..\\Switch\\Switch.vcxproj|B:\\OneDrive\\Documents\\Git\\CPP_Intro_Task1\\Switch\\Switch.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -17,7 +29,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 185,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
@@ -25,26 +37,65 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
+              "Title": "PrintArray.cpp",
+              "DocumentMoniker": "B:\\OneDrive\\Documents\\Git\\CPP_Intro_Task1\\CPP_Intro_Task1\\PrintArray.cpp",
+              "RelativeDocumentMoniker": "PrintArray.cpp",
+              "ToolTip": "B:\\OneDrive\\Documents\\Git\\CPP_Intro_Task1\\CPP_Intro_Task1\\PrintArray.cpp",
+              "RelativeToolTip": "PrintArray.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-20T00:33:48.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MinimumElement.cpp",
+              "DocumentMoniker": "B:\\OneDrive\\Documents\\Git\\CPP_Intro_Task1\\CPP_Intro_Task1\\MinimumElement.cpp",
+              "RelativeDocumentMoniker": "MinimumElement.cpp",
+              "ToolTip": "B:\\OneDrive\\Documents\\Git\\CPP_Intro_Task1\\CPP_Intro_Task1\\MinimumElement.cpp",
+              "RelativeToolTip": "MinimumElement.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-20T00:25:42.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FIZZBUZZ.cpp",
+              "DocumentMoniker": "B:\\OneDrive\\Documents\\Git\\CPP_Intro_Task1\\CPP_Intro_Task1\\FIZZBUZZ.cpp",
+              "RelativeDocumentMoniker": "FIZZBUZZ.cpp",
+              "ToolTip": "B:\\OneDrive\\Documents\\Git\\CPP_Intro_Task1\\CPP_Intro_Task1\\FIZZBUZZ.cpp",
+              "RelativeToolTip": "FIZZBUZZ.cpp",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-20T00:20:51.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "Switch.cpp",
               "DocumentMoniker": "B:\\OneDrive\\Documents\\Git\\CPP_Intro_Task1\\Switch\\Switch.cpp",
               "RelativeDocumentMoniker": "..\\Switch\\Switch.cpp",
               "ToolTip": "B:\\OneDrive\\Documents\\Git\\CPP_Intro_Task1\\Switch\\Switch.cpp",
               "RelativeToolTip": "..\\Switch\\Switch.cpp",
-              "ViewState": "AgIAACgAAAAAAAAAAAAowD8AAAAYAAAAAAAAAA==",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACcAAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-02-19T22:21:07.009Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Statistics.cpp",
               "DocumentMoniker": "B:\\OneDrive\\Documents\\Git\\CPP_Intro_Task1\\CPP_Intro_Task1\\Statistics.cpp",
               "RelativeDocumentMoniker": "Statistics.cpp",
-              "ToolTip": "B:\\OneDrive\\Documents\\Git\\CPP_Intro_Task1\\CPP_Intro_Task1\\Statistics.cpp",
-              "RelativeToolTip": "Statistics.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAgAAAAAAAAAA==",
+              "ToolTip": "B:\\OneDrive\\Documents\\Git\\CPP_Intro_Task1\\CPP_Intro_Task1\\Statistics.cpp*",
+              "RelativeToolTip": "Statistics.cpp*",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACUAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-02-19T06:58:11.898Z",
               "EditorCaption": ""
