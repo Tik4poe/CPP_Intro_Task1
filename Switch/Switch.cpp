@@ -3,7 +3,7 @@
 
 using namespace std;
 
-// potion type enum
+// Used in the switch to apply the effects
 enum potiontype
 {
 	Health = 1,
@@ -12,7 +12,7 @@ enum potiontype
 	Magic
 };
 
-// player struct
+// what the effects get applied to and print out player stats
 struct Player
 {
 	int health = 30;
@@ -37,7 +37,7 @@ Player ApplyPotion(potiontype potion, Player &player);
 int main()
 {
 	Player person;
-	const Player personDefault;
+	const Player personDefault;// to reset the person stats
 
 	ApplyPotion(Health, person);
 	assert(person.health == 100);
@@ -46,7 +46,7 @@ int main()
 	assert(person.magic == 30);
 
 	person = personDefault;
-    
+
 	ApplyPotion(Speed, person);
 	assert(person.health == 20);
 	assert(person.speed == 50);
@@ -70,6 +70,8 @@ int main()
 	assert(person.magic == 100);
 }
 
+
+// check what potionType is being used and apply the correspondding effects to the player and return those values
 Player ApplyPotion(potiontype potion, Player &player)
 {
 	switch (potion)
