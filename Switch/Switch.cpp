@@ -71,7 +71,7 @@ int main()
 }
 
 
-// check what potionType is being used and apply the correspondding effects to the player and return those values
+// check what potionType is being used and apply the corresponding effects to the player and return those values
 Player ApplyPotion(potiontype potion, Player &player)
 {
 	switch (potion)

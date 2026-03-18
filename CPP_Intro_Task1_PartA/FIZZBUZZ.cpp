@@ -10,6 +10,7 @@ int main()
 {
 	cout << "=--------- FIZZBUZZ ---------=" << "\n\n";
 
+	//testing
 	assert(FizzBuzz(7) == "7");
 	assert(FizzBuzz(3) == "FIZZ");
 	assert(FizzBuzz(5) == "BUZZ");
